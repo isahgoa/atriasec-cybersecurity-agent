@@ -330,4 +330,4 @@ Projeto acadêmico desenvolvido a partir do DIO Agent, disponibilizado pela Digi
 
 ---
 
-O AtriaSec busca ensinar não apenas o que estudar, mas como investigar, avaliar evidências e evoluir de maneira responsável em cibersegurança.
+O AtriaSec DIO Agent busca ensinar não apenas o que estudar, mas como investigar, avaliar evidências e evoluir de maneira responsável em cibersegurança.
